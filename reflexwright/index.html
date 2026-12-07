@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<title>Reflexwright: tap automation for Android, in development</title>
+<meta name="description" content="Reflexwright is an Android app by OmniCraft Enterprises that repeats taps, swipes and typing for you. It is in development and not yet released.">
+<link rel="canonical" href="https://omnicraft-ent.com/reflexwright/">
+<meta name="theme-color" content="#07090D">
+<link rel="stylesheet" href="../assets/reflexwright.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="bar"><div class="bar-inner"><a class="logo" href="../">Omni<span>Craft</span></a><nav aria-label="Reflexwright"><a href="../reflexwright/" aria-current="page">Overview</a><a href="../reflexwright/privacy/">Privacy</a><a href="../reflexwright/terms/">Terms</a></nav></div></div>
+<header class="hero">
+  <svg width="76" height="56" viewBox="0 0 76 56" aria-hidden="true"><g fill="none" stroke-linecap="round"><path d="M10 44 C22 44 22 16 36 16 S50 40 66 12" stroke="#FF0078" stroke-width="1.6" stroke-dasharray="1 5"/><circle cx="36" cy="16" r="11" stroke="#00FFAA" stroke-width="1.2" opacity=".45"/><circle cx="36" cy="16" r="6.5" stroke="#00FFAA" stroke-width="1.6"/></g><g fill="#fff"><circle cx="10" cy="44" r="2.6"/><circle cx="36" cy="16" r="2.8"/><circle cx="66" cy="12" r="2.6"/></g></svg>
+  <div class="kicker">An Android app by OmniCraft</div>
+  <h1>Reflexwright</h1>
+  <p>Teach your phone the routine once. Reflexwright repeats the taps, swipes and typing for you.</p>
+  <p class="meta"><span class="pill">In development</span></p>
+</header>
+<main id="main">
+  <section class="card short" aria-labelledby="status">
+    <h2 id="status">Where things stand</h2>
+    <p>Reflexwright is still being built. It is not in any app store, there is no download, and we are not running a public beta. This page describes what we are making, and it will change as the app does. Nothing here is a promise of a feature or a date.</p>
+  </section>
+
+  <h2>What it is</h2>
+  <p class="lead">Reflexwright is an Android app that does the tapping for you. You show it a routine once, or build one step by step, and it repeats the taps, swipes and typing on your screen whenever you ask.</p>
+  <p>It is for the chores a phone makes you do by hand: the same six taps every morning, a form you fill in over and over, a long list you have to scroll and check. You decide what runs, you start it, and you can stop it at any moment.</p>
+
+  <h2>What we're building</h2>
+  <ul class="grid">
+    <li><h3>Quick taps</h3><p>Set up a single tap or a set of taps and run them from a small floating panel on top of other apps.</p></li>
+    <li><h3>Record and replay</h3><p>Record your own taps and swipes, trim and adjust them on a timeline, then play them back.</p></li>
+    <li><h3>Automation Studio</h3><p>Build an automation from blocks: tap, swipe, type, wait, open an app, plus conditions, loops and variables for when things get complicated.</p></li>
+    <li><h3>Find things on screen</h3><p>Act on a button by its label, or on a picture, a colour or a piece of text the app finds on the screen, so a routine can cope when the layout moves.</p></li>
+    <li><h3>Triggers</h3><p>Start an automation by hand, or let it start by itself on a schedule or when something happens on your phone.</p></li>
+    <li><h3>Marketplace</h3><p>A planned place to share automations you've made and to try ones made by other people.</p></li>
+  </ul>
+  <p class="note">The app is planned with a free tier and paid Pro and Pro+ plans. Which features sit in which plan, and the prices, are not final.</p>
+
+  <h2>How it works</h2>
+  <ol class="steps">
+    <li><strong>You turn it on.</strong> Reflexwright works through Android's accessibility service, which is the part of Android that lets one app tap and read the screen on your behalf. It stays off until you switch it on in your phone's settings, and you can switch it off again at any time.</li>
+    <li><strong>You make an automation.</strong> Record it, set up a quick tap, or build it in the Studio. The app checks it and tells you about problems before it runs.</li>
+    <li><strong>You run it.</strong> Start it from the app or from the floating panel. Markers show what it is doing, and an emergency stop ends it straight away.</li>
+  </ol>
+
+  <h2>Built to be upfront</h2>
+  <ul>
+    <li><strong>It only does what you set up.</strong> The accessibility service is used for the automations you create, for finding things on screen, and for the emergency stop.</li>
+    <li><strong>Your automations live on your phone.</strong> Screenshots the app takes to find things on screen stay on the device.</li>
+    <li><strong>Sharing is opt-in.</strong> Usage statistics and crash reports are off unless you turn them on.</li>
+    <li><strong>It asks before it listens.</strong> A trigger that needs something sensitive, such as your location or notifications, asks for that permission when you set it up, and explains why.</li>
+  </ul>
+  <p class="note">The <a href="privacy/">privacy policy</a> and <a href="terms/">terms</a> are working drafts. They will be finished before the app is released.</p>
+
+  <h2>Common questions</h2>
+  <details>
+    <summary>Can I download it?</summary>
+    <p>Not yet. The app is unfinished and has not been released anywhere. When that changes, this page will say so.</p>
+  </details>
+  <details>
+    <summary>When will it be ready?</summary>
+    <p>We don't have a date. We would rather finish it properly than announce a day and miss it.</p>
+  </details>
+  <details>
+    <summary>Which phones will it run on?</summary>
+    <p>It is being built for Android 8.0 and newer. There is no iPhone version planned.</p>
+  </details>
+  <details>
+    <summary>Why does it need accessibility access?</summary>
+    <p>Android only lets an app tap, swipe and read what is on the screen for you through its accessibility service. Reflexwright can't work without it. The app shows a plain explanation before sending you to the setting, and nothing runs until you have turned it on yourself.</p>
+  </details>
+  <details>
+    <summary>Will it work in every app?</summary>
+    <p>No. Some apps and screens block automation or screenshots, banking apps for example, and some apps' rules don't allow automated use. You are responsible for using Reflexwright in line with the rules of the apps you use it with.</p>
+  </details>
+  <details>
+    <summary>Will it need root?</summary>
+    <p>No. It is designed to work on an ordinary, unmodified phone.</p>
+  </details>
+
+  <h2>Contact</h2>
+  <p>Questions or ideas? Write to <a class="mail" href="mailto:reflexwright-support@omnicraft-ent.com">reflexwright-support@<wbr>omnicraft-ent.com</a>.</p>
+
+</main>
+<footer>
+<nav aria-label="Footer"><a href="../reflexwright/" aria-current="page">Overview</a><a href="../reflexwright/privacy/">Privacy</a><a href="../reflexwright/terms/">Terms</a><a href="../">OmniCraft Enterprises</a></nav>
+<p>&copy; 2026 OmniCraft Enterprises LLC · Bronx, New York</p>
+</footer>
+</body>
+</html>
